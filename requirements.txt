@@ -1,4 +1,4 @@
-streamlit>=1.40
+streamlit>=1.50
 langgraph>=1.0
 langchain-core>=1.0
 langchain-groq>=1.0

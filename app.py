@@ -86,12 +86,12 @@ def run_with_log(label: str, fn):
             box.write(str(exc))
 
 
-if st.sidebar.button("① Ingest & analyse new calls", use_container_width=True, disabled=not settings.has_groq):
+if st.sidebar.button("① Ingest & analyse new calls", width="stretch", disabled=not settings.has_groq):
     from callsense.ingest import ingest
 
     run_with_log("Ingesting calls", lambda say: ingest(trigger="streamlit", progress=say))
 
-if st.sidebar.button("② Check Airtable payments", use_container_width=True, disabled=not settings.has_airtable):
+if st.sidebar.button("② Check Airtable payments", width="stretch", disabled=not settings.has_airtable):
     from callsense.airtable_sync import sync_purchases
 
     def _sync(say):
@@ -101,7 +101,7 @@ if st.sidebar.button("② Check Airtable payments", use_container_width=True, di
 
     run_with_log("Checking Airtable", _sync)
 
-if st.sidebar.button("③ Post weekly report to Slack", use_container_width=True,
+if st.sidebar.button("③ Post weekly report to Slack", width="stretch",
                      disabled=not (settings.has_slack and settings.slack_report_channel)):
     from callsense.slack_utils import post_weekly_report
 
@@ -139,7 +139,7 @@ with tab_dash:
             "rep": "Rep", "calls": "Calls", "closed": "Closed", "close_rate": "Close rate %",
             "awaiting_payment": "Awaiting payment", "revenue": "Revenue $"})
         left, right = st.columns([3, 2])
-        left.dataframe(df, hide_index=True, use_container_width=True)
+        left.dataframe(df, hide_index=True, width="stretch")
         right.bar_chart(df.set_index("Rep")[["Calls", "Closed"]], stack=False)
 
         calls = find_calls(start=start, end=end)
@@ -174,7 +174,7 @@ with tab_calls:
             "Objection": CATEGORY_LABELS.get(c.objection_category or "none"), "Outcome on call": c.call_outcome,
             "Transcript": c.transcript_source, "Recording": c.link,
         } for c in shown])
-        st.dataframe(table, hide_index=True, use_container_width=True,
+        st.dataframe(table, hide_index=True, width="stretch",
                      column_config={"Recording": st.column_config.LinkColumn("Recording", display_text="open")})
 
         pick = st.selectbox("Call details", shown, format_func=lambda c: f"#{c.id} · {c.prospect_name} · {c.rep_name} · {fmt_date(c.call_start)}")
@@ -266,14 +266,14 @@ with tab_pay:
         cols = st.columns(len(counts))
         for col, (k, v) in zip(cols, counts.items()):
             col.metric(k.replace("_", " ").title(), v)
-        st.dataframe(df, hide_index=True, use_container_width=True)
+        st.dataframe(df, hide_index=True, width="stretch")
 
     if settings.has_airtable and st.button("Show Airtable payments that match no call"):
         from callsense.airtable_sync import fetch_payments, match_payments
         from callsense.db import utcnow
 
         out = match_payments(calls, fetch_payments(), settings.purchase_window_days, utcnow().date())
-        st.dataframe(pd.DataFrame(out["unlinked"]), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(out["unlinked"]), hide_index=True, width="stretch")
 
 
 with tab_jobs:
@@ -284,7 +284,7 @@ with tab_jobs:
             "Job": r.job, "Trigger": r.trigger, "Started (UTC)": r.started_at, "Status": r.status,
             "Seconds": round((r.finished_at - r.started_at).total_seconds(), 1) if r.finished_at else None,
             "Detail": r.detail,
-        } for r in runs]), hide_index=True, use_container_width=True)
+        } for r in runs]), hide_index=True, width="stretch")
     else:
         st.info("No automation runs yet.")
 
@@ -293,6 +293,6 @@ with tab_jobs:
                "or when Groq answers 429, and resume afterwards. Waits from scheduled GitHub Actions runs are "
                "in each run's log and in the job's Detail column above.")
     if GROQ_EVENTS:
-        st.dataframe(pd.DataFrame(list(GROQ_EVENTS)[::-1]), hide_index=True, use_container_width=True)
+        st.dataframe(pd.DataFrame(list(GROQ_EVENTS)[::-1]), hide_index=True, width="stretch")
     else:
         st.info("No rate-limit waits in this app session.")

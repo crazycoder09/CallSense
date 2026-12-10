@@ -68,3 +68,13 @@ pytest -q                                            # matching-rule tests
 4. Airtable: Daniel Wright said yes on his call but hasn't paid → add the row from `sample_data/demo_new_payment.csv`
    in Airtable (or `python -m callsense.cli demo-payment`) → click **② Check Airtable payments** → Slack announces
    the closed deal and the dashboard/report update.
+
+## Screenshots
+| | |
+|---|---|
+| Dashboard – per-rep calls, closed deals, close rate | ![](docs/screenshots/01_dashboard.png) |
+| Calls – AI analysis per call | ![](docs/screenshots/02_calls.png) |
+| Airtable matching – how each call was matched | ![](docs/screenshots/03_airtable_matching.png) |
+| Automation log – ingestion, Airtable sync, weekly report runs | ![](docs/screenshots/04_automation_log.png) |
+| Ask CallSense – same LangGraph agent as the Slack bot | ![](docs/screenshots/05_ask_agent.png) |
+| GitHub Actions – scheduled workflows | ![](docs/screenshots/06_github_actions_runs.png) |
