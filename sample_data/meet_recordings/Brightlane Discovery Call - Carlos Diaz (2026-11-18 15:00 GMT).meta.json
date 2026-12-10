@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Carlos Diaz",
+  "start_time": "2026-11-18T15:00:00Z",
+  "end_time": "2026-11-18T15:28:00Z",
+  "organizer": {
+    "name": "Emily Rodriguez",
+    "email": "emily.rodriguez@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Emily Rodriguez",
+      "email": "emily.rodriguez@brightlane-demo.com"
+    },
+    {
+      "name": "Carlos Diaz",
+      "email": "carlos@diazfitness.example.com"
+    }
+  ],
+  "calendar_event_id": "evt62c6546c3430",
+  "meet_code": "jwx-97cd-hos"
+}

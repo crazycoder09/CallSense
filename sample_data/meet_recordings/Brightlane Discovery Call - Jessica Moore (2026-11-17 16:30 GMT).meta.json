@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Jessica Moore",
+  "start_time": "2026-11-17T16:30:00Z",
+  "end_time": "2026-11-17T17:02:00Z",
+  "organizer": {
+    "name": "David Kim",
+    "email": "david.kim@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "David Kim",
+      "email": "david.kim@brightlane-demo.com"
+    },
+    {
+      "name": "Jessica Moore",
+      "email": "jess.moore@outlook.com"
+    }
+  ],
+  "calendar_event_id": "evtb4a9be6261bc",
+  "meet_code": "jqz-a4ae-gkr"
+}

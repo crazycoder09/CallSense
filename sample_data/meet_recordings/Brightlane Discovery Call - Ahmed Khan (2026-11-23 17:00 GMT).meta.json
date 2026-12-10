@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Ahmed Khan",
+  "start_time": "2026-11-23T17:00:00Z",
+  "end_time": "2026-11-23T17:31:00Z",
+  "organizer": {
+    "name": "Priya Sharma",
+    "email": "priya.sharma@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Priya Sharma",
+      "email": "priya.sharma@brightlane-demo.com"
+    },
+    {
+      "name": "Ahmed Khan",
+      "email": "ahmed.khan@example.com"
+    }
+  ],
+  "calendar_event_id": "evtdfd76640dbcb",
+  "meet_code": "dpc-e244-fps"
+}

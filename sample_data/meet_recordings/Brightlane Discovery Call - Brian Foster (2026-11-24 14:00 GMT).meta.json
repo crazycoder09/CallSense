@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Brian Foster",
+  "start_time": "2026-11-24T14:00:00Z",
+  "end_time": "2026-11-24T14:30:00Z",
+  "organizer": {
+    "name": "David Kim",
+    "email": "david.kim@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "David Kim",
+      "email": "david.kim@brightlane-demo.com"
+    },
+    {
+      "name": "Brian Foster",
+      "email": "brian.foster@example.com"
+    }
+  ],
+  "calendar_event_id": "evt9dd46af1dfdc",
+  "meet_code": "fwz-71fe-hlv"
+}

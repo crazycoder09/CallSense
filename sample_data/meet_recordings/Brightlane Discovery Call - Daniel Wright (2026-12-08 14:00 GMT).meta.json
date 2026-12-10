@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Daniel Wright",
+  "start_time": "2026-12-08T14:00:00Z",
+  "end_time": "2026-12-08T14:34:00Z",
+  "organizer": {
+    "name": "Priya Sharma",
+    "email": "priya.sharma@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Priya Sharma",
+      "email": "priya.sharma@brightlane-demo.com"
+    },
+    {
+      "name": "Daniel Wright",
+      "email": "daniel.wright@example.com"
+    }
+  ],
+  "calendar_event_id": "evt93857a5f0730",
+  "meet_code": "jtz-a861-epu"
+}

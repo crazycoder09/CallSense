@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Chloe Martin",
+  "start_time": "2026-12-07T15:00:00Z",
+  "end_time": "2026-12-07T15:26:00Z",
+  "organizer": {
+    "name": "John Carter",
+    "email": "john.carter@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@brightlane-demo.com"
+    },
+    {
+      "name": "Chloe Martin",
+      "email": "chloe.martin@example.com"
+    }
+  ],
+  "calendar_event_id": "evt4401730365f0",
+  "meet_code": "asy-9d0d-flu"
+}

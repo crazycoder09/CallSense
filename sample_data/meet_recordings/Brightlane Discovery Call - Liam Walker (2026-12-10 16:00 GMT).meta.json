@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Liam Walker",
+  "start_time": "2026-12-10T16:00:00Z",
+  "end_time": "2026-12-10T16:24:00Z",
+  "organizer": {
+    "name": "Sarah Mitchell",
+    "email": "sarah.mitchell@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Sarah Mitchell",
+      "email": "sarah.mitchell@brightlane-demo.com"
+    },
+    {
+      "name": "Liam Walker",
+      "email": "liam.walker@example.com"
+    }
+  ],
+  "calendar_event_id": "evt4fbe3a605b4b",
+  "meet_code": "dta-5394-inq"
+}

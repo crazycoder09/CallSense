@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Rachel Adams",
+  "start_time": "2026-12-02T15:00:00Z",
+  "end_time": "2026-12-02T15:43:00Z",
+  "organizer": {
+    "name": "Emily Rodriguez",
+    "email": "emily.rodriguez@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Emily Rodriguez",
+      "email": "emily.rodriguez@brightlane-demo.com"
+    },
+    {
+      "name": "Rachel Adams",
+      "email": "rachel.adams@example.com"
+    }
+  ],
+  "calendar_event_id": "evt1d3b69d0566a",
+  "meet_code": "jmz-6fa0-gnt"
+}

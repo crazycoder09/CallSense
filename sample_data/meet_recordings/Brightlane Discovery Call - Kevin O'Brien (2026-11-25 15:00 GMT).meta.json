@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Kevin O'Brien",
+  "start_time": "2026-11-25T15:00:00Z",
+  "end_time": "2026-11-25T15:39:00Z",
+  "organizer": {
+    "name": "Marcus Lee",
+    "email": "marcus.lee@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Marcus Lee",
+      "email": "marcus.lee@brightlane-demo.com"
+    },
+    {
+      "name": "Kevin O'Brien",
+      "email": "kevin.obrien@example.com"
+    }
+  ],
+  "calendar_event_id": "evt983a0c4ace48",
+  "meet_code": "dpb-18ae-enr"
+}

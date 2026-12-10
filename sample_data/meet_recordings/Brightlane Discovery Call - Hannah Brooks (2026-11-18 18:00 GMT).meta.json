@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Hannah Brooks",
+  "start_time": "2026-11-18T18:00:00Z",
+  "end_time": "2026-11-18T18:42:00Z",
+  "organizer": {
+    "name": "Marcus Lee",
+    "email": "marcus.lee@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Marcus Lee",
+      "email": "marcus.lee@brightlane-demo.com"
+    },
+    {
+      "name": "Hannah Brooks",
+      "email": "hannah.brooks@gmail.com"
+    }
+  ],
+  "calendar_event_id": "evt92113f1428ba",
+  "meet_code": "esa-1464-fms"
+}

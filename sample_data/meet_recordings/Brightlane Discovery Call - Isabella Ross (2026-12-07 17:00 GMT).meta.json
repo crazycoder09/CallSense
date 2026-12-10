@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Isabella Ross",
+  "start_time": "2026-12-07T17:00:00Z",
+  "end_time": "2026-12-07T17:25:00Z",
+  "organizer": {
+    "name": "Sarah Mitchell",
+    "email": "sarah.mitchell@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Sarah Mitchell",
+      "email": "sarah.mitchell@brightlane-demo.com"
+    },
+    {
+      "name": "Isabella Ross",
+      "email": "isabella.ross@example.com"
+    }
+  ],
+  "calendar_event_id": "evt5910516d8c94",
+  "meet_code": "gqz-6b7e-dlv"
+}

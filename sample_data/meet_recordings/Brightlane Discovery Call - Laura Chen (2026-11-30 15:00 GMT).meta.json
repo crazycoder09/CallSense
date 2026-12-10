@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Laura Chen",
+  "start_time": "2026-11-30T15:00:00Z",
+  "end_time": "2026-11-30T15:33:00Z",
+  "organizer": {
+    "name": "John Carter",
+    "email": "john.carter@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@brightlane-demo.com"
+    },
+    {
+      "name": "Laura Chen",
+      "email": "laura.chen@example.com"
+    }
+  ],
+  "calendar_event_id": "evt9d3a93386ea7",
+  "meet_code": "fmc-b5dc-fpr"
+}

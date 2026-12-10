@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Follow-up Call - Olivia Bennett",
+  "start_time": "2026-11-23T15:00:00Z",
+  "end_time": "2026-11-23T15:48:00Z",
+  "organizer": {
+    "name": "Sarah Mitchell",
+    "email": "sarah.mitchell@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Sarah Mitchell",
+      "email": "sarah.mitchell@brightlane-demo.com"
+    },
+    {
+      "name": "Olivia Bennett",
+      "email": "olivia.bennett@example.com"
+    }
+  ],
+  "calendar_event_id": "evt50ba5402f61c",
+  "meet_code": "bqz-aa79-hmt"
+}

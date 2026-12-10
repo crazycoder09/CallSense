@@ -1,0 +1,3 @@
+-r requirements.txt
+edge-tts>=7.0   # only for scripts/generate_sample_data.py
+pytest>=8.0

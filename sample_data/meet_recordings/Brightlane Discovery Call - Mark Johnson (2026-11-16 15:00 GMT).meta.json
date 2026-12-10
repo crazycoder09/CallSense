@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Mark Johnson",
+  "start_time": "2026-11-16T15:00:00Z",
+  "end_time": "2026-11-16T15:29:00Z",
+  "organizer": {
+    "name": "John Carter",
+    "email": "john.carter@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "John Carter",
+      "email": "john.carter@brightlane-demo.com"
+    },
+    {
+      "name": "Mark Johnson",
+      "email": "mark.johnson@gmail.com"
+    }
+  ],
+  "calendar_event_id": "evt587be4d2a8e3",
+  "meet_code": "htx-02ba-jmt"
+}

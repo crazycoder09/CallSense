@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Olivia Bennett",
+  "start_time": "2026-11-16T17:00:00Z",
+  "end_time": "2026-11-16T17:44:00Z",
+  "organizer": {
+    "name": "Sarah Mitchell",
+    "email": "sarah.mitchell@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Sarah Mitchell",
+      "email": "sarah.mitchell@brightlane-demo.com"
+    },
+    {
+      "name": "Olivia Bennett",
+      "email": "olivia.bennett@example.com"
+    }
+  ],
+  "calendar_event_id": "evt8ff79c0e8fe9",
+  "meet_code": "dpx-511e-fnr"
+}

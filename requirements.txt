@@ -1,0 +1,16 @@
+streamlit>=1.40
+langgraph>=1.0
+langchain-core>=1.0
+langchain-groq>=1.0
+groq>=1.0
+slack-bolt>=1.21
+slack-sdk>=3.33
+pyairtable>=3.0
+sqlalchemy>=2.0
+psycopg[binary]>=3.2
+google-api-python-client>=2.150
+google-auth>=2.35
+python-dotenv>=1.0
+pydantic>=2.9
+rapidfuzz>=3.10
+pandas>=2.2

@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Sophie Walsh",
+  "start_time": "2026-11-30T17:00:00Z",
+  "end_time": "2026-11-30T17:25:00Z",
+  "organizer": {
+    "name": "Priya Sharma",
+    "email": "priya.sharma@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Priya Sharma",
+      "email": "priya.sharma@brightlane-demo.com"
+    },
+    {
+      "name": "Sophie Walsh",
+      "email": "sophie.walsh@example.com"
+    }
+  ],
+  "calendar_event_id": "evte47af2ad3c58",
+  "meet_code": "bqy-1414-ins"
+}

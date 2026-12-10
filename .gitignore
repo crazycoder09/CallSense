@@ -1,0 +1,17 @@
+# secrets
+.env
+.streamlit/secrets.toml
+credentials/
+*.json.key
+
+# python
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+
+# os / editor
+.DS_Store
+.vscode/
+.idea/

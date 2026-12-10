@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Brightlane Discovery Call - Omar Haddad",
+  "start_time": "2026-12-09T15:00:00Z",
+  "end_time": "2026-12-09T15:32:00Z",
+  "organizer": {
+    "name": "Emily Rodriguez",
+    "email": "emily.rodriguez@brightlane-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Emily Rodriguez",
+      "email": "emily.rodriguez@brightlane-demo.com"
+    },
+    {
+      "name": "Omar Haddad",
+      "email": "omar.haddad@example.com"
+    }
+  ],
+  "calendar_event_id": "evteb36259ebdb5",
+  "meet_code": "ksc-e972-glq"
+}
